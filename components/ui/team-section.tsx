@@ -10,7 +10,7 @@ const teamMembers = [
     name: "Mouad Guarraz",
     title: "Creative developer · rfs studio",
     handle: "mouadgua",
-    avatarUrl: "/mouad-guarraz.jpeg",
+    avatarUrl: "/mouad-guarraz.png",
     email: "mouadguarraz@gmail.com",
     links: [
       { label: "Instagram", href: "https://www.instagram.com/mouadinho__", icon: ExternalLink },
