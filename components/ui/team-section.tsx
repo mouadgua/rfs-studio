@@ -16,7 +16,7 @@ const teamMembers = [
       { label: "Instagram", href: "https://www.instagram.com/mouadinho__", icon: ExternalLink },
       { label: "GitHub", href: "https://github.com/mouadgua", icon: ExternalLink },
       { label: "Email", href: "mailto:mouadguarraz@gmail.com", icon: Mail },
-      { label: "Téléphone", href: "tel:+212674451180", icon: Phone },
+      { label: "Téléphone", href: "tel:+212674451180", icon: Phone }
     ],
   },
   {
@@ -30,6 +30,7 @@ const teamMembers = [
       { label: "Instagram", href: "https://www.instagram.com/thisaint_youssef?igsh=bXFxbWR1cmZpaXJz", icon: ExternalLink },
       { label: "GitHub", href: "https://github.com/rfifissaclub-png", icon: ExternalLink },
       { label: "Email", href: "mailto:elhansaliyoussef8@gmail.com", icon: Mail },
+      { label: "Téléphone", href: "tel:+212644900591", icon: Phone }
     ],
   },
 ];
